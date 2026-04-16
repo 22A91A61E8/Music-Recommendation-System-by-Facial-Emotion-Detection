@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: 'Sora', sans-serif;
+  background: #030712;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  @apply rounded-2xl border border-cyan-400/20 bg-slate-900/60 p-5 shadow-xl;
+}
+
+.section-title {
+  @apply font-heading text-xl text-cyan-200;
+}
+
+.section-subtitle {
+  @apply text-sm text-slate-300;
+}
